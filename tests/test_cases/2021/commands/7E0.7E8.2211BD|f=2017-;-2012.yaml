@@ -1,32 +1,32 @@
 command_id: 7E0.7E8.2211BD|f=2017-;-2012
 test_cases:
 - expected_values:
-    S4_PQ35_OIL_LVL_CRIT: 14.796
+    S4_EOT_ECM: 96.8
   response: "2211BD1\n7E8 05 62 11 BD 0E 73 "
 - expected_values:
-    S4_PQ35_OIL_LVL_CRIT: 15.112
+    S4_EOT_ECM: 104.7
   response: "2211BD1\n7E8 05 62 11 BD 0E C2 "
 - expected_values:
-    S4_PQ35_OIL_LVL_CRIT: 14.164
+    S4_EOT_ECM: 81
   response: '7E8 05 62 11 BD 0D D5 '
 - expected_values:
-    S4_PQ35_OIL_LVL_CRIT: 14.544
+    S4_EOT_ECM: 90.5
   response: '7E8 05 62 11 BD 0E 34 '
 - expected_values:
-    S4_PQ35_OIL_LVL_CRIT: 14.844
+    S4_EOT_ECM: 98
   response: '7E8 05 62 11 BD 0E 7F '
 - expected_values:
-    S4_PQ35_OIL_LVL_CRIT: 14.912
+    S4_EOT_ECM: 99.7
   response: '7E8 05 62 11 BD 0E 90 '
 - expected_values:
-    S4_PQ35_OIL_LVL_CRIT: 11.828
+    S4_EOT_ECM: 22.6
   response: 7E8056211BD0B8D
 - expected_values:
-    S4_PQ35_OIL_LVL_CRIT: 12.28
+    S4_EOT_ECM: 33.9
   response: 7E8056211BD0BFE
 - expected_values:
-    S4_PQ35_OIL_LVL_CRIT: 13.312
+    S4_EOT_ECM: 59.7
   response: 7E8056211BD0D00
 - expected_values:
-    S4_PQ35_OIL_LVL_CRIT: 14.344
+    S4_EOT_ECM: 85.5
   response: 7E8056211BD0E02
