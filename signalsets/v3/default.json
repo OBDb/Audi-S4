@@ -1382,9 +1382,9 @@
   "signals": [
     {"id": "S4_PQ35_OIL_LVL", "path": "Engine", "fmt": { "len": 16, "max": 131.068, "min": -131.072, "div": 250, "sign": true, "unit": "millimeters" }, "name": "Engine oil level"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "11BD"}, "freq": 1, "filter": { "to": 2012, "from": 2017 }, "dbgfilter": { "to": 2017, "years": [2019, 2020, 2022], "from": 2024 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "11BD"}, "freq": 5, "filter": { "to": 2012, "from": 2017 }, "dbgfilter": { "to": 2017, "years": [2019, 2020, 2022], "from": 2024 },
   "signals": [
-    {"id": "S4_PQ35_OIL_LVL_CRIT", "path": "Engine", "fmt": { "len": 16, "max": 131.068, "min": -131.072, "div": 250, "sign": true, "unit": "millimeters" }, "name": "Critical engine oil level"}
+    {"id": "S4_EOT_ECM", "path": "Engine", "fmt": { "len": 16, "max": 6280.4, "min": -273.1, "div": 10, "add": -273.1, "nullmin": -60, "nullmax": 150, "unit": "celsius" }, "name": "Engine oil temperature", "suggestedMetric": "engineOilTemperature"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "11BE"}, "freq": 5, "filter": { "to": 2012, "from": 2017 }, "dbgfilter": { "to": 2017, "years": [2019, 2022], "from": 2024 },
   "signals": [
