@@ -1,6 +1,9 @@
 command_id: 746.7B0.2227C4|fc=1
 test_cases:
 - expected_values:
+    S4_WINDSHIELD_T: 29.168
+  response: 7B0076227C476801D40
+- expected_values:
     S4_WINDSHIELD_T: 29.744
   response: 7B0076227C477401DC0
 - expected_values:
