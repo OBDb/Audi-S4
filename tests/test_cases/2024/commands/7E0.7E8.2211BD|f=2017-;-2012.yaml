@@ -4,11 +4,11 @@ test_cases:
     S4_EOT_ECM: 18.5
   response: 7E8056211BD0B64
 - expected_values:
-    S4_EOT_ECM: 50.1
-  response: 7E8056211BD0CA0
-- expected_values:
-    S4_EOT_ECM: 56.8
-  response: 7E8056211BD0CE3
+    S4_EOT_ECM: 36.8
+  response: 7E8056211BD0C1B
 - expected_values:
     S4_EOT_ECM: 59.3
   response: 7E8056211BD0CFC
+- expected_values:
+    S4_EOT_ECM: 88.9
+  response: 7E8056211BD0E24

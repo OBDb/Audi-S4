@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     S4_AVG_INJ_TIME: 1.1484
   response: 7E80762128C00000B37
+- expected_values:
+    S4_AVG_INJ_TIME: 1.1904
+  response: 7E80762128C00000BA0

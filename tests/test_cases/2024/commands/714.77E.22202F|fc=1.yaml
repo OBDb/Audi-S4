@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     S4_PQ35_OIL_T: -58
   response: 77E0462202F00
+- expected_values:
+    S4_PQ35_OIL_T: -8
+  response: 77E0462202F32

@@ -36,3 +36,9 @@ test_cases:
   response: |-
     77A100B62123A0000FB
     77A21320000F919AAAA
+- expected_values:
+    S4_BZE_Q_ELAD: 6384.1
+    S4_BZE_Q_LAD: 6434.7
+  response: |-
+    77A100B62123A0000FB
+    77A215B0000F961AAAA

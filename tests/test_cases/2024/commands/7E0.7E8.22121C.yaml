@@ -12,3 +12,6 @@ test_cases:
 - expected_values:
     S4_AIR_FILLING: 23.60207
   response: 7E80562121C03EF
+- expected_values:
+    S4_AIR_FILLING: 24.4224
+  response: 7E80562121C0412

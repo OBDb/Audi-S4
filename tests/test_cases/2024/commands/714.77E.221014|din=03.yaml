@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     S4_DASH_AMBIENT_AIR_T: 9
   response: '77E0462101476'
+- expected_values:
+    S4_DASH_AMBIENT_AIR_T: 10.5
+  response: '77E0462101479'

@@ -7,5 +7,23 @@ test_cases:
     S4_BATTERY_V: 11860
   response: 7E80562105A0251
 - expected_values:
+    S4_BATTERY_V: 14260
+  response: 7E80562105A02C9
+- expected_values:
+    S4_BATTERY_V: 14340
+  response: 7E80562105A02CD
+- expected_values:
     S4_BATTERY_V: 14360
   response: 7E80562105A02CE
+- expected_values:
+    S4_BATTERY_V: 14400
+  response: 7E80562105A02D0
+- expected_values:
+    S4_BATTERY_V: 14460
+  response: 7E80562105A02D3
+- expected_values:
+    S4_BATTERY_V: 14540
+  response: 7E80562105A02D7
+- expected_values:
+    S4_BATTERY_V: 14860
+  response: 7E80562105A02E7
