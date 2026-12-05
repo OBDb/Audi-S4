@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.22121A|din=03
+test_cases:
+- expected_values:
+    S4_PRE_INJ_3_ACTIVATION: 0.1196
+  response: 7E80562121A012B

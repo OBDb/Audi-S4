@@ -1,0 +1,5 @@
+command_id: 7E1.7E9.222104
+test_cases:
+- expected_values:
+    S4_ATF_T: 39
+  response: 7E9046221044F

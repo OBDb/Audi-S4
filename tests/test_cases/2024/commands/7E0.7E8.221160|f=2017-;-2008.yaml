@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.221160|f=2017-;-2008
+test_cases:
+- expected_values:
+    S4_ODO_HD: 30115429
+  response: 7E80762116001CB8665

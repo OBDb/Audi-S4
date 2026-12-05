@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.2214F8|f=2012-;-2008
+test_cases:
+- expected_values:
+    S4_AAT_V1: 50.48
+  response: 7E8056214F80B14

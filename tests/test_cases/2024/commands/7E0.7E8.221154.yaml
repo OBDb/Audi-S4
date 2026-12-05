@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.221154
+test_cases:
+- expected_values:
+    S4_EM_TORQ_2: 112.78125
+  response: 7E8056211540E19

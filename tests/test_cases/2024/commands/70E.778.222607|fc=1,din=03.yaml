@@ -1,0 +1,5 @@
+command_id: 70E.778.222607|fc=1,din=03
+test_cases:
+- expected_values:
+    S4_CLT_FAN_ACTIVATION_SPEC: 45
+  response: 7780562260701C2

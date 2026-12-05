@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.22109B
+test_cases:
+- expected_values:
+    S4_ECT_RAD_OUT_2: -272.8
+  response: 7E80562109B0003

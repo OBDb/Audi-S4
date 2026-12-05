@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.221421
+test_cases:
+- expected_values:
+    S4_EXH_T_BEFORE_CAT: 388.1
+  response: 7E80562142119D4
+- expected_values:
+    S4_EXH_T_BEFORE_CAT: 408.2
+  response: 7E8056214211A9D

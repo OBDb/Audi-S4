@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.2211EF
+test_cases:
+- expected_values:
+    S4_P_BEFORE_THROTTLE: 1017.89025
+  response: 7E8056211EF65CA
+- expected_values:
+    S4_P_BEFORE_THROTTLE: 1018.6715
+  response: 7E8056211EF65DE

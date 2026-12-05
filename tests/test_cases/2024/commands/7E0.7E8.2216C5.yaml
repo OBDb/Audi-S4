@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.2216C5
+test_cases:
+- expected_values:
+    S4_THROTTLE_REGULATOR: 1.69531
+  response: 7E8056216C500D9
+- expected_values:
+    S4_THROTTLE_REGULATOR: 3.54688
+  response: 7E8056216C501C6
+- expected_values:
+    S4_THROTTLE_REGULATOR: 4.40625
+  response: 7E8056216C50234

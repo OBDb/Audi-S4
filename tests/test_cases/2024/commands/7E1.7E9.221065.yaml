@@ -1,0 +1,5 @@
+command_id: 7E1.7E9.221065
+test_cases:
+- expected_values:
+    S4_CLU_1_T_TIME_RANGE_0: 102.4
+  response: '7E9056210650014'

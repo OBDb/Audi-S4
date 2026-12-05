@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.22174B
+test_cases:
+- expected_values:
+    S4_INT_CAM_ADPT_BIAS: -0.48341
+  response: 7E80562174BFFEA
+- expected_values:
+    S4_INT_CAM_ADPT_BIAS: -0.35157
+  response: 7E80562174BFFF0

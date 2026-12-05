@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.221340
+test_cases:
+- expected_values:
+    S4_TQ_INCREASE_REQ_ESP: -46661.6
+  response: 7E807621340FFF8E148

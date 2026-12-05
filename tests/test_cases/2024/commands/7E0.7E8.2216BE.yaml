@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.2216BE
+test_cases:
+- expected_values:
+    S4_VLV_LIFT_SYSTEM: 63
+  response: 7E8046216BE3F

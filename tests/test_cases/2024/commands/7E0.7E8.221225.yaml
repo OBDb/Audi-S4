@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.221225
+test_cases:
+- expected_values:
+    S4_TQ_LOSS_ADPT_IDLE: -3.6
+  response: 7E805621225FFDC
+- expected_values:
+    S4_TQ_LOSS_ADPT_IDLE: -2.7
+  response: 7E805621225FFE5

@@ -1,0 +1,7 @@
+command_id: 710.77A.222AB6|fc=1
+test_cases:
+- expected_values:
+    S4_RANGE_V2: 35
+  response: |-
+    77A100A622AB6002300
+    77A212307FD01AAAAAA

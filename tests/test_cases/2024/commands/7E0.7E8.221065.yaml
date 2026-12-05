@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.221065
+test_cases:
+- expected_values:
+    S4_CYL_HEAD_T: 155.42
+  response: 7E8056210650D5B
+- expected_values:
+    S4_CYL_HEAD_T: 157.58
+  response: 7E8056210650D67
+- expected_values:
+    S4_CYL_HEAD_T: 162.98
+  response: 7E8056210650D85

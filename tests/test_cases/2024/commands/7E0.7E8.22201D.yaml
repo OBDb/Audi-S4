@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.22201D
+test_cases:
+- expected_values:
+    S4_CAM_ADJ_INT_SPEC: 61.7
+  response: 7E80562201D0269

@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.22128A
+test_cases:
+- expected_values:
+    S4_FUEL_T: 62.25
+  response: 7E80462128A93
+- expected_values:
+    S4_FUEL_T: 66
+  response: 7E80462128A98

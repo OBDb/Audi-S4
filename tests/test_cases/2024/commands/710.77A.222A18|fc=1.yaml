@@ -1,0 +1,8 @@
+command_id: 710.77A.222A18|fc=1
+test_cases:
+- expected_values:
+    S4_ENTIRE_ENERGY: 6376.7
+  response: 77A06622A1800F917
+- expected_values:
+    S4_ENTIRE_ENERGY: 6377.7
+  response: 77A06622A1800F921

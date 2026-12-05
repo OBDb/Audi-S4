@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.221018
+test_cases:
+- expected_values:
+    S4_CLT_FAN_REQ_AC: 0
+  response: '7E8056210180000'
+- expected_values:
+    S4_CLT_FAN_REQ_AC: 28.40569
+  response: '7E8056210180917'

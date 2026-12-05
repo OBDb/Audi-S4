@@ -1,0 +1,17 @@
+command_id: 710.77A.222A1C|fc=1
+test_cases:
+- expected_values:
+    S4_GEN_CURRENT: 9
+  response: 77A05622A1C0000
+- expected_values:
+    S4_GEN_CURRENT: 72.3
+  response: 77A05622A1C0279
+- expected_values:
+    S4_GEN_CURRENT: 74.3
+  response: 77A05622A1C028D
+- expected_values:
+    S4_GEN_CURRENT: 79.1
+  response: 77A05622A1C02BD
+- expected_values:
+    S4_GEN_CURRENT: 82
+  response: 77A05622A1C02DA

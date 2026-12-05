@@ -1,0 +1,12 @@
+command_id: 710.77A.222AB5|fc=1
+test_cases:
+- expected_values:
+    S4_RANGE_EST_CAN: 2047
+  response: |-
+    77A100D622AB5003100
+    77A213107FF07FF0000
+- expected_values:
+    S4_RANGE_EST_CAN: 2047
+  response: |-
+    77A100D622AB5003200
+    77A213207FF07FF0000

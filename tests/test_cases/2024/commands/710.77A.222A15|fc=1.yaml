@@ -1,0 +1,17 @@
+command_id: 710.77A.222A15|fc=1
+test_cases:
+- expected_values:
+    S4_ENERGY_BALANCE_LAST: 0.6
+  response: 77A05622A15003C
+- expected_values:
+    S4_ENERGY_BALANCE_LAST: 1.4
+  response: 77A05622A15008C
+- expected_values:
+    S4_ENERGY_BALANCE_LAST: 1.6
+  response: 77A05622A1500A0
+- expected_values:
+    S4_ENERGY_BALANCE_LAST: 1.7
+  response: 77A05622A1500AA
+- expected_values:
+    S4_ENERGY_BALANCE_LAST: 1.8
+  response: 77A05622A1500B4

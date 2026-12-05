@@ -1,0 +1,7 @@
+command_id: 7E1.7E9.221124|fc=1
+test_cases:
+- expected_values:
+    S4_CLU_1_HI_ADPT_POINT: 3.781
+  response: |-
+    7E9100D6211240EC513
+    7E9210C77BE1430376D

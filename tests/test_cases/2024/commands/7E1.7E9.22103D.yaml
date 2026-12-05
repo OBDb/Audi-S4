@@ -1,0 +1,5 @@
+command_id: 7E1.7E9.22103D
+test_cases:
+- expected_values:
+    S4_ODO_7E1_2: 30250
+  response: 7E90662103D00762A

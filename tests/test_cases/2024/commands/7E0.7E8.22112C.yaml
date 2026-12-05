@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.22112C
+test_cases:
+- expected_values:
+    S4_SPARK_EFFICIENCY_DEV: 53.108
+  response: 7E80462112C44

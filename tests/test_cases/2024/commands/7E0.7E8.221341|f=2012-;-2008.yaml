@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.221341|f=2012-;-2008
+test_cases:
+- expected_values:
+    S4_PQ35_CAMS_END: -6553.6
+  response: '7E8056213418000'
+- expected_values:
+    S4_PQ35_CAMS_END: -557.4
+  response: 7E805621341F51D
+- expected_values:
+    S4_PQ35_CAMS_END: -238.6
+  response: 7E805621341FB57

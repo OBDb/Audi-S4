@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.221740
+test_cases:
+- expected_values:
+    S4_INT_CAM_ADPT_SENS: 0.17578
+  response: '7E8056217400008'

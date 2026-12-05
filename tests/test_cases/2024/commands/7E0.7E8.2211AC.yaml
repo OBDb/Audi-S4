@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.2211AC
+test_cases:
+- expected_values:
+    S4_MAF_THROUGH_THROTTLE: 0
+  response: 7E8056211AC0000
+- expected_values:
+    S4_MAF_THROUGH_THROTTLE: 13.2
+  response: 7E8056211AC0084
+- expected_values:
+    S4_MAF_THROUGH_THROTTLE: 16.2
+  response: 7E8056211AC00A2

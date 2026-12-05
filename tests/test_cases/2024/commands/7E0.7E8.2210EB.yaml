@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.2210EB
+test_cases:
+- expected_values:
+    S4_CRANK_ROT_ANG: 0
+  response: 7E8056210EB0000

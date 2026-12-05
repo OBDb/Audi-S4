@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.2211CD
+test_cases:
+- expected_values:
+    S4_TCO_1_SYS: 0.69141
+  response: 7E8056211CD00B1
+- expected_values:
+    S4_TCO_1_SYS: 254.9375
+  response: 7E8056211CDFEF0

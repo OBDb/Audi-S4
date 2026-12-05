@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.22147D
+test_cases:
+- expected_values:
+    S4_MOTOR_I: 0
+  response: 7E80562147D0000

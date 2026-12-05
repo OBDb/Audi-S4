@@ -1,0 +1,5 @@
+command_id: 7E1.7E9.22102C
+test_cases:
+- expected_values:
+    S4_PQ35_CLUTCH_2_T: 141
+  response: 7E90462102C8D

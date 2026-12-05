@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.222AE9
+test_cases:
+- expected_values:
+    S4_EXH_GAS_T_CALC_AFTER: 183.39088
+  response: 7E805622AE94C15
+- expected_values:
+    S4_EXH_GAS_T_CALC_AFTER: 297.19208
+  response: 7E805622AE95F0C
+- expected_values:
+    S4_EXH_GAS_T_CALC_AFTER: 383.49816
+  response: 7E805622AE96D6E

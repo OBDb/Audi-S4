@@ -1,0 +1,5 @@
+command_id: 7E1.7E9.222108
+test_cases:
+- expected_values:
+    S4_DRIVING_RES_INDEX: -2
+  response: 7E9046221087E

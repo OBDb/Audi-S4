@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.221189|f=2012-;-2008
+test_cases:
+- expected_values:
+    S4_PQ35_CAMS_EDGE_POS_2: 4063.937
+  response: 7E805621189FFFF

@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.2210EC
+test_cases:
+- expected_values:
+    S4_VLV_TIM_DIFF_ACT_SET: -0.35938
+  response: 7E8056210ECFFE9
+- expected_values:
+    S4_VLV_TIM_DIFF_ACT_SET: -0.125
+  response: 7E8056210ECFFF8

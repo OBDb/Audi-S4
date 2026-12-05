@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.221743
+test_cases:
+- expected_values:
+    S4_INTEGRATED_MASS_AIR_SINCE: 0
+  response: '7E8056217430000'
+- expected_values:
+    S4_INTEGRATED_MASS_AIR_SINCE: 351.64884
+  response: 7E80562174303DD
+- expected_values:
+    S4_INTEGRATED_MASS_AIR_SINCE: 440.53884
+  response: 7E80562174304D7

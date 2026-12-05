@@ -1,0 +1,11 @@
+command_id: 713.77D.222005|fc=1
+test_cases:
+- expected_values:
+    S4_P_BRAKE_SERVO_UNIT: -921.9375
+  response: 77D05622005C661
+- expected_values:
+    S4_P_BRAKE_SERVO_UNIT: -912.625
+  response: 77D05622005C6F6
+- expected_values:
+    S4_P_BRAKE_SERVO_UNIT: -527.625
+  response: 77D05622005DF06

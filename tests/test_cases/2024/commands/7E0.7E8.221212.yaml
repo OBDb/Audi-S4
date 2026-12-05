@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.221212
+test_cases:
+- expected_values:
+    S4_KNOCK_SENS_CYL_2_7E0: 0.03995
+  response: 7E8076212120000CCCD
