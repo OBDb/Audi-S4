@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.2211DC
+test_cases:
+- expected_values:
+    S4_MAP_RAW: 368.98438
+  response: 7E8056211DC1273
+- expected_values:
+    S4_MAP_RAW: 409.6875
+  response: 7E8056211DC147C
+- expected_values:
+    S4_MAP_RAW: 1016.09375
+  response: 7E8056211DC32CE

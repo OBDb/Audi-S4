@@ -1,0 +1,5 @@
+command_id: 710.77A.222A0C
+test_cases:
+- expected_values:
+    S4_BAT_SOC: 52
+  response: 77A04622A0C34

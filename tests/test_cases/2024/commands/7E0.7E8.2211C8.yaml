@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.2211C8
+test_cases:
+- expected_values:
+    S4_LOW_FUEL_P_ACT: 573.8
+  response: 7E8056211C8166A
+- expected_values:
+    S4_LOW_FUEL_P_ACT: 628.1
+  response: 7E8056211C81889
+- expected_values:
+    S4_LOW_FUEL_P_ACT: 737.4
+  response: 7E8056211C81CCE
+- expected_values:
+    S4_LOW_FUEL_P_ACT: 737.7
+  response: 7E8056211C81CD1

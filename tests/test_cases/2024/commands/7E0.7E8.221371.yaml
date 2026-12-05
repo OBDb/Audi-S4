@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.221371
+test_cases:
+- expected_values:
+    S4_CAM_ADJ_EXH_BANK_1_SPEC: -12.368
+  response: 7E805621371F9F6
+- expected_values:
+    S4_CAM_ADJ_EXH_BANK_1_SPEC: -12.328
+  response: 7E805621371F9FB

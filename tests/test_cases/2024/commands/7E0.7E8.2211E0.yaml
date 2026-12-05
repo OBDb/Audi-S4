@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.2211E0
+test_cases:
+- expected_values:
+    S4_CMD_CRANK_TQ: 28.9
+  response: 7E8056211E00121
+- expected_values:
+    S4_CMD_CRANK_TQ: 31.3
+  response: 7E8056211E00139
+- expected_values:
+    S4_CMD_CRANK_TQ: -20
+  response: 7E8056211E0FF38

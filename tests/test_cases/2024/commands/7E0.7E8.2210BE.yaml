@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.2210BE
+test_cases:
+- expected_values:
+    S4_REQ_TQ_AMOUNT: 0
+  response: 7E8056210BE0000
+- expected_values:
+    S4_REQ_TQ_AMOUNT: 30.2
+  response: 7E8056210BE012E

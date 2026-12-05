@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.22F430
+test_cases:
+- expected_values:
+    S4_WARM_UPS: 198
+  response: 7E80462F430C6

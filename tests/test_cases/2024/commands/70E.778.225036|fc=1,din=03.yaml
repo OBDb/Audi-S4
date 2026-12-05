@@ -1,0 +1,27 @@
+command_id: 70E.778.225036|fc=1,din=03
+test_cases:
+- expected_values:
+    S4_HUMIDITY_SENS_REL: 58.905
+  response: |-
+    778100C625036006F00
+    778217701DD022B00AA
+- expected_values:
+    S4_HUMIDITY_SENS_REL: 59.4
+  response: |-
+    778100C625036007000
+    778217801E1022F00AA
+- expected_values:
+    S4_HUMIDITY_SENS_REL: 59.4
+  response: |-
+    778100C625036007000
+    778217801E1023000AA
+- expected_values:
+    S4_HUMIDITY_SENS_REL: 59.895
+  response: |-
+    778100C625036007000
+    778217901E2022E00AA
+- expected_values:
+    S4_HUMIDITY_SENS_REL: 59.895
+  response: |-
+    778100C625036007000
+    778217901E2022F00AA

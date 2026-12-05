@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.2210E0|f=2017-;-2008
+test_cases:
+- expected_values:
+    S4_ODO: 30250
+  response: 7E8076210E00000762A

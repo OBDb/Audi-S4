@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.22177D
+test_cases:
+- expected_values:
+    S4_OIL_P_ACT_7E0: 104.8
+  response: 7E80562177D0418
+- expected_values:
+    S4_OIL_P_ACT_7E0: 224.2
+  response: 7E80562177D08C2

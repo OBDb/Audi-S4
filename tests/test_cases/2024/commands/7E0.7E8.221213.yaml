@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.221213
+test_cases:
+- expected_values:
+    S4_PQ35_ENVD_CAM_IN_1: 0
+  response: 7E80762121300003FCF
+- expected_values:
+    S4_PQ35_ENVD_CAM_IN_1: 0
+  response: '7E80762121300004158'
+- expected_values:
+    S4_PQ35_ENVD_CAM_IN_1: 0
+  response: 7E8076212130000CCCD

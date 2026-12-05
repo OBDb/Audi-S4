@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.222CD8
+test_cases:
+- expected_values:
+    S4_OIL_P_VLV_PISTON: 0
+  response: 7E805622CD80000

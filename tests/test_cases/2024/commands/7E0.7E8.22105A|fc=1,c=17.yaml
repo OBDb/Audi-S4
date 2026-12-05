@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.22105A|fc=1,c=17
+test_cases:
+- expected_values:
+    S4_BATTERY_V: 11520
+  response: 7E80562105A0240

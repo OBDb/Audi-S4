@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.221216
+test_cases:
+- expected_values:
+    S4_REL_LOAD: 21.75261
+  response: 7E80562121603A0
+- expected_values:
+    S4_REL_LOAD: 67.32056
+  response: 7E8056212160B38
+- expected_values:
+    S4_REL_LOAD: 67.60185
+  response: 7E8056212160B44

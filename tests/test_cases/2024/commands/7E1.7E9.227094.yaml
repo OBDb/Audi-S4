@@ -1,0 +1,5 @@
+command_id: 7E1.7E9.227094
+test_cases:
+- expected_values:
+    S4_FILL_P_CLU_E: -30
+  response: 7E904627094FD

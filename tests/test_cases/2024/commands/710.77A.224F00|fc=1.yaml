@@ -1,0 +1,14 @@
+command_id: 710.77A.224F00|fc=1
+test_cases:
+- expected_values:
+    S4_GEN_V_ACT: 11.7
+  response: 77A04624F000B
+- expected_values:
+    S4_GEN_V_ACT: 14.9
+  response: 77A04624F002B
+- expected_values:
+    S4_GEN_V_ACT: 15.1
+  response: 77A04624F002D
+- expected_values:
+    S4_GEN_V_ACT: 15.2
+  response: 77A04624F002E

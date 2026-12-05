@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.221004
+test_cases:
+- expected_values:
+    S4_AAT_V2: -1.32031
+  response: 7E805621004FF57
+- expected_values:
+    S4_AAT_V2: -1.27344
+  response: 7E805621004FF5D
+- expected_values:
+    S4_AAT_V2: -1.16406
+  response: 7E805621004FF6B

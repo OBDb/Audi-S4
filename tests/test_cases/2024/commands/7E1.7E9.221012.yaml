@@ -1,0 +1,5 @@
+command_id: 7E1.7E9.221012
+test_cases:
+- expected_values:
+    S4_ID_CURRENT_DRIVING: 0
+  response: '7E90462101200'

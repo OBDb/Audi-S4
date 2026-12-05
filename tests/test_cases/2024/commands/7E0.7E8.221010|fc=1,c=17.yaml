@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.221010|fc=1,c=17
+test_cases:
+- expected_values:
+    S4_ENGINE_TORQUE: 0
+  response: '7E8056210100000'

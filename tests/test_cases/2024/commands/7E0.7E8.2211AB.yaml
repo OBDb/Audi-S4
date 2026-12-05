@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.2211AB
+test_cases:
+- expected_values:
+    S4_INT_MODEL_AIR_MASS: 0
+  response: 7E8056211AB0000
+- expected_values:
+    S4_INT_MODEL_AIR_MASS: 14.1
+  response: 7E8056211AB008D
+- expected_values:
+    S4_INT_MODEL_AIR_MASS: 16.5
+  response: 7E8056211AB00A5

@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.2213A0|fc=1,c=17
+test_cases:
+- expected_values:
+    S4_COOLANT_T_MODELED_VALUE: 69.2
+  response: 7E8056213A00D5F

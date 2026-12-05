@@ -1,0 +1,8 @@
+command_id: 746.7B0.222606|fc=1,din=03
+test_cases:
+- expected_values:
+    S4_CLIMATE_RAD_FAN_ACT_DUTY: 0
+  response: 7B0056226060064
+- expected_values:
+    S4_CLIMATE_RAD_FAN_ACT_DUTY: 0.4
+  response: 7B0056226060140

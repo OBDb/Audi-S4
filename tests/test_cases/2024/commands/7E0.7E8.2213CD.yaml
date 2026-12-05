@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.2213CD
+test_cases:
+- expected_values:
+    S4_MAF_RATE: 0
+  response: 7E8076213CD00001F75

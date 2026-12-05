@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.22430E
+test_cases:
+- expected_values:
+    S4_NUM_INJECTIONS: 0
+  response: 7E80562430E0000
+- expected_values:
+    S4_NUM_INJECTIONS: 2814
+  response: 7E80562430E0AFE

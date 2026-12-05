@@ -1,0 +1,32 @@
+command_id: 710.77A.22123A|fc=1
+test_cases:
+- expected_values:
+    S4_BZE_Q_ELAD: 6375.2
+    S4_BZE_Q_LAD: 6427.9
+  response: |-
+    77A100B62123A0000FB
+    77A21170000F908AAAA
+- expected_values:
+    S4_BZE_Q_ELAD: 6376.2
+    S4_BZE_Q_LAD: 6429.3
+  response: |-
+    77A100B62123A0000FB
+    77A21250000F912AAAA
+- expected_values:
+    S4_BZE_Q_ELAD: 6376.2
+    S4_BZE_Q_LAD: 6429.5
+  response: |-
+    77A100B62123A0000FB
+    77A21270000F912AAAA
+- expected_values:
+    S4_BZE_Q_ELAD: 6376.2
+    S4_BZE_Q_LAD: 6429.6
+  response: |-
+    77A100B62123A0000FB
+    77A21280000F912AAAA
+- expected_values:
+    S4_BZE_Q_ELAD: 6376.2
+    S4_BZE_Q_LAD: 6429.7
+  response: |-
+    77A100B62123A0000FB
+    77A21290000F912AAAA

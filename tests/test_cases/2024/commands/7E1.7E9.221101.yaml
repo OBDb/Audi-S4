@@ -1,0 +1,5 @@
+command_id: 7E1.7E9.221101
+test_cases:
+- expected_values:
+    S4_ADPT_CNT_TSF_LOCKUP: 22
+  response: '7E9056211010016'

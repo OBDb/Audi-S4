@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.2211D5
+test_cases:
+- expected_values:
+    S4_HIGH_FUEL_P: -5.146
+  response: 7E8056211D5D7CC
+- expected_values:
+    S4_HIGH_FUEL_P: -3.9
+  response: 7E8056211D5E188
+- expected_values:
+    S4_HIGH_FUEL_P: -0.048
+  response: 7E8056211D5FFA0

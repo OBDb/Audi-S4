@@ -1,0 +1,8 @@
+command_id: 7E1.7E9.220805
+test_cases:
+- expected_values:
+    S4_BRAKE_LIGHT_ON: 1
+    S4_BRAKE_LIGHT_ON_VALID: 1
+    S4_BRAKE_PRESSED: 0
+    S4_BRAKE_PRESSED_VALID: 0
+  response: '7E90462080509'

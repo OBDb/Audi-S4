@@ -1,0 +1,5 @@
+command_id: 7E1.7E9.222B1C
+test_cases:
+- expected_values:
+    S4_TIRE_FR_SPD: 0
+  response: 7E905622B1C0000

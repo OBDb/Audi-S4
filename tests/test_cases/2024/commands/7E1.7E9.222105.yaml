@@ -1,0 +1,5 @@
+command_id: 7E1.7E9.222105
+test_cases:
+- expected_values:
+    S4_TQ_TRANSMITTING: 14.2
+  response: 7E905622105008E

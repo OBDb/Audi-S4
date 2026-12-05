@@ -1,0 +1,5 @@
+command_id: 7E1.7E9.227095
+test_cases:
+- expected_values:
+    S4_ADPT_CNT_CLU_E: 28
+  response: 7E9046270951C

@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.221755
+test_cases:
+- expected_values:
+    S4_EXH_CAM_ADPT_SENS: -1.51614
+  response: 7E805621755FFBB

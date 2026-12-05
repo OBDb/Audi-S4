@@ -1,0 +1,5 @@
+command_id: 7E1.7E9.221066
+test_cases:
+- expected_values:
+    S4_ANALYSIS_CLU_1_T_1: 481.3
+  response: 7E905621066015E

@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.221633
+test_cases:
+- expected_values:
+    S4_LONGITUDINAL_ACCEL: -0.162
+  response: 7E805621633FF5E
+- expected_values:
+    S4_LONGITUDINAL_ACCEL: -0.159
+  response: 7E805621633FF61
+- expected_values:
+    S4_LONGITUDINAL_ACCEL: -0.154
+  response: 7E805621633FF66

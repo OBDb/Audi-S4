@@ -1,0 +1,8 @@
+command_id: 746.7B0.222612|fc=1,din=03
+test_cases:
+- expected_values:
+    S4_CLIMATE_T_AFTER_EVAP: 0
+  response: 7B0056226120069
+- expected_values:
+    S4_CLIMATE_T_AFTER_EVAP: 0
+  response: 7B00562261200B0

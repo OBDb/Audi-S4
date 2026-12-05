@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.2215C1
+test_cases:
+- expected_values:
+    S4_IAT_BEFORE_THROTTLE: -39.75
+  response: 7E8056215C10B2C
+- expected_values:
+    S4_IAT_BEFORE_THROTTLE: -39.75
+  response: 7E8056215C10B3D
+- expected_values:
+    S4_IAT_BEFORE_THROTTLE: -39.75
+  response: 7E8056215C10B7D
