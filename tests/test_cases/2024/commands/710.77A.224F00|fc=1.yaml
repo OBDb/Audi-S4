@@ -4,6 +4,9 @@ test_cases:
     S4_GEN_V_ACT: 11.7
   response: 77A04624F000B
 - expected_values:
+    S4_GEN_V_ACT: 12.1
+  response: 77A04624F000F
+- expected_values:
     S4_GEN_V_ACT: 14.9
   response: 77A04624F002B
 - expected_values:

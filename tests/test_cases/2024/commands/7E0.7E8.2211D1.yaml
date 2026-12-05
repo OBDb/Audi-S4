@@ -4,5 +4,8 @@ test_cases:
     S4_BRAKE_BOOSTER_RAW_P: 103
   response: 7E8056211D10067
 - expected_values:
+    S4_BRAKE_BOOSTER_RAW_P: 351
+  response: 7E8056211D1015F
+- expected_values:
     S4_BRAKE_BOOSTER_RAW_P: 495
   response: 7E8056211D101EF

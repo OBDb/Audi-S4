@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     S4_FILL_P_CLU_C: 70
   response: 7E90462708C07
+- expected_values:
+    S4_FILL_P_CLU_C: 90
+  response: 7E90462708C09

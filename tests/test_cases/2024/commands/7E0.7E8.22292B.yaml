@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     S4_ADPT_THROTTLE_VLV: 0
   response: 7E80462292B00
+- expected_values:
+    S4_ADPT_THROTTLE_VLV: 8
+  response: 7E80462292B08

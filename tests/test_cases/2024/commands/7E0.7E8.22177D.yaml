@@ -4,5 +4,8 @@ test_cases:
     S4_OIL_P_ACT_7E0: 104.8
   response: 7E80562177D0418
 - expected_values:
+    S4_OIL_P_ACT_7E0: 105.4
+  response: 7E80562177D041E
+- expected_values:
     S4_OIL_P_ACT_7E0: 224.2
   response: 7E80562177D08C2

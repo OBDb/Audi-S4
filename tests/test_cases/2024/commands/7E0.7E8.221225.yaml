@@ -4,5 +4,8 @@ test_cases:
     S4_TQ_LOSS_ADPT_IDLE: -3.6
   response: 7E805621225FFDC
 - expected_values:
+    S4_TQ_LOSS_ADPT_IDLE: -3.5
+  response: 7E805621225FFDD
+- expected_values:
     S4_TQ_LOSS_ADPT_IDLE: -2.7
   response: 7E805621225FFE5

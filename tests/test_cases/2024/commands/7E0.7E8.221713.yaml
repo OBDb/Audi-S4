@@ -1,6 +1,9 @@
 command_id: 7E0.7E8.221713
 test_cases:
 - expected_values:
+    S4_TOT_MASS_GASOLINE: 45.0553
+  response: '7E8056217130840'
+- expected_values:
     S4_TOT_MASS_GASOLINE: 45.24729
   response: '7E8056217130849'
 - expected_values:

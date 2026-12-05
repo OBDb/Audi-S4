@@ -4,6 +4,12 @@ test_cases:
     S4_HVBAT_CSMP_AVG_INT: 25
     S4_RANGE_EST_INT: 0
   response: |-
+    77A100D622AB4003000
+    77A2100000000000019
+- expected_values:
+    S4_HVBAT_CSMP_AVG_INT: 25
+    S4_RANGE_EST_INT: 0
+  response: |-
     77A100D622AB4003100
     77A2100000000000019
 - expected_values:

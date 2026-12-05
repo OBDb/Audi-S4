@@ -7,5 +7,8 @@ test_cases:
     S4_TURBOCHARGER_INLET_P: 409.14062
   response: 7E8056211D41475
 - expected_values:
+    S4_TURBOCHARGER_INLET_P: 1018.98438
+  response: 7E8056211D432F3
+- expected_values:
     S4_TURBOCHARGER_INLET_P: 1019.6875
   response: 7E8056211D432FC

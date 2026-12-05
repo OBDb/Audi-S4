@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     S4_SEG_AD_MMV_ER_MID_2: 0.70286
   response: 7E8056211340B84
+- expected_values:
+    S4_SEG_AD_MMV_ER_MID_2: 0.71001
+  response: 7E8056211340BA2

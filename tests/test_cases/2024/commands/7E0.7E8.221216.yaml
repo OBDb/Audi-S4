@@ -4,6 +4,9 @@ test_cases:
     S4_REL_LOAD: 21.75261
   response: 7E80562121603A0
 - expected_values:
+    S4_REL_LOAD: 65.82039
+  response: 7E8056212160AF8
+- expected_values:
     S4_REL_LOAD: 67.32056
   response: 7E8056212160B38
 - expected_values:

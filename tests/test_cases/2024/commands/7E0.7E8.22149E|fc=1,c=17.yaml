@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     S4_INTAKE_AIR_T_IN_INTAKE_MANIFOLD: 21
   response: 7E80462149E5C
+- expected_values:
+    S4_INTAKE_AIR_T_IN_INTAKE_MANIFOLD: 21.75
+  response: 7E80462149E5D

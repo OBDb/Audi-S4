@@ -15,3 +15,6 @@ test_cases:
 - expected_values:
     S4_ENERGY_BALANCE_LAST: 1.8
   response: 77A05622A1500B4
+- expected_values:
+    S4_ENERGY_BALANCE_LAST: 2.7
+  response: 77A05622A15010E

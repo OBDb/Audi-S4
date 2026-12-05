@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     S4_CYL_HEAD_T: 162.98
   response: 7E8056210650D85
+- expected_values:
+    S4_CYL_HEAD_T: 171.44
+  response: 7E8056210650DB4

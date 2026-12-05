@@ -1,6 +1,9 @@
 command_id: 7E0.7E8.2211DD
 test_cases:
 - expected_values:
+    S4_INT_MANIFOLD_P_CMD: 244.53125
+  response: 7E8056211DD0C3A
+- expected_values:
     S4_INT_MANIFOLD_P_CMD: 245.07812
   response: 7E8056211DD0C41
 - expected_values:

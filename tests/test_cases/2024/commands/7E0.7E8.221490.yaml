@@ -7,5 +7,8 @@ test_cases:
     S4_BRAKE_BOOSTER_LOW_P_ACT: 720.5561
   response: 7E805621490480E
 - expected_values:
+    S4_BRAKE_BOOSTER_LOW_P_ACT: 840.24513
+  response: '7E8056214905406'
+- expected_values:
     S4_BRAKE_BOOSTER_LOW_P_ACT: 924.30871
   response: 7E8056214905C6E

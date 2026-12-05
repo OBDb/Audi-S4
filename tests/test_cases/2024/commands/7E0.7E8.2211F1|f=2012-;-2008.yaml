@@ -4,6 +4,9 @@ test_cases:
     S4_PQ35_TRANS_IN_SPD: 1648.5
   response: 7E8056211F10CE1
 - expected_values:
+    S4_PQ35_TRANS_IN_SPD: 1650.5
+  response: 7E8056211F10CE5
+- expected_values:
     S4_PQ35_TRANS_IN_SPD: 1651.5
   response: 7E8056211F10CE7
 - expected_values:

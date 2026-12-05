@@ -1,6 +1,9 @@
 command_id: 7E0.7E8.221004
 test_cases:
 - expected_values:
+    S4_AAT_V2: 0
+  response: '7E8056210040000'
+- expected_values:
     S4_AAT_V2: -1.32031
   response: 7E805621004FF57
 - expected_values:

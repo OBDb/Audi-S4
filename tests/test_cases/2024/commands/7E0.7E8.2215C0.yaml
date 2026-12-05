@@ -1,6 +1,9 @@
 command_id: 7E0.7E8.2215C0
 test_cases:
 - expected_values:
+    S4_IAT_RAW: 24.6
+  response: 7E8056215C00BA1
+- expected_values:
     S4_IAT_RAW: 26.9
   response: 7E8056215C00BB8
 - expected_values:

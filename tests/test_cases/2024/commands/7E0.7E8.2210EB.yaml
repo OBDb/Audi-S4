@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     S4_CRANK_ROT_ANG: 0
   response: 7E8056210EB0000
+- expected_values:
+    S4_CRANK_ROT_ANG: 120
+  response: 7E8056210EB04B0

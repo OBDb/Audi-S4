@@ -4,5 +4,8 @@ test_cases:
     S4_ENG_OIL_SUMP_T: 121.76
   response: 7E8056215B70CA0
 - expected_values:
+    S4_ENG_OIL_SUMP_T: 134.54
+  response: 7E8056215B70CE7
+- expected_values:
     S4_ENG_OIL_SUMP_T: 137.6
   response: 7E8056215B70CF8

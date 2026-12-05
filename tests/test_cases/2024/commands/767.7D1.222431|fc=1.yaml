@@ -1,6 +1,10 @@
 command_id: 767.7D1.222431|fc=1
 test_cases:
 - expected_values:
+    S4_GPS_SATS_TRACKED: 9
+    S4_GPS_SATS_VISIBLE: 4
+  response: 7D106622431040905
+- expected_values:
     S4_GPS_SATS_TRACKED: 11
     S4_GPS_SATS_VISIBLE: 4
   response: 7D106622431040B05

@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     S4_PQ35_CHG_AIR_P: 0.39216
   response: '77E0462221101'
+- expected_values:
+    S4_PQ35_CHG_AIR_P: 47.84314
+  response: 77E046222117A

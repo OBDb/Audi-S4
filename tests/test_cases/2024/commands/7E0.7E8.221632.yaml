@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     S4_EOT_MEAS: 69.1
   response: 7E8056216320D5E
+- expected_values:
+    S4_EOT_MEAS: 77
+  response: 7E8056216320DAD

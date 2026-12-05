@@ -4,5 +4,8 @@ test_cases:
     S4_OIL_LEVEL: 7.3292
   response: 7E8056211BA4793
 - expected_values:
+    S4_OIL_LEVEL: 8.5544
+  response: 7E8056211BA538A
+- expected_values:
     S4_OIL_LEVEL: 8.5744
   response: 7E8056211BA53BC

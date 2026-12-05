@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     S4_ECT_RADIATOR_OUTLET_V_1: 22.7
   response: 7E8056215CD0B8E
+- expected_values:
+    S4_ECT_RADIATOR_OUTLET_V_1: 25.1
+  response: 7E8056215CD0BA6

@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     S4_THROTTLE_REGULATOR: 4.40625
   response: 7E8056216C50234
+- expected_values:
+    S4_THROTTLE_REGULATOR: 14.84375
+  response: 7E8056216C5076C

@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     S4_STEER_WHL_T: 68
   response: 77A056255054400
+- expected_values:
+    S4_STEER_WHL_T: 69
+  response: 77A056255054500

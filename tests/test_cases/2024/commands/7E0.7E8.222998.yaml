@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     S4_MANUAL_ENG_STARTS: 3489
   response: 7E8056229980DA1
+- expected_values:
+    S4_MANUAL_ENG_STARTS: 3490
+  response: 7E8056229980DA2

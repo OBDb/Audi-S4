@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     S4_AAT: 10.5
   response: 7B0056226090069
+- expected_values:
+    S4_AAT: 11
+  response: 7B005622609006E

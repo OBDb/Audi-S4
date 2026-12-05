@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     S4_WINDSHIELD_T: 30.32
   response: 7B0076227C478801E40
+- expected_values:
+    S4_WINDSHIELD_T: 30.896
+  response: 7B0076227C479001CC0
