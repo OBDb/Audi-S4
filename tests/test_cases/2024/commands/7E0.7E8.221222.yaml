@@ -4,5 +4,8 @@ test_cases:
     S4_TQ_LOSS_ADPT_AC_COMP: -0.9
   response: 7E805621222FFF7
 - expected_values:
+    S4_TQ_LOSS_ADPT_AC_COMP: -0.7
+  response: 7E805621222FFF9
+- expected_values:
     S4_TQ_LOSS_ADPT_AC_COMP: -0.6
   response: 7E805621222FFFA

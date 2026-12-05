@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     S4_CMD_CRANK_TQ: -20
   response: 7E8056211E0FF38
+- expected_values:
+    S4_CMD_CRANK_TQ: -13.2
+  response: 7E8056211E0FF7C

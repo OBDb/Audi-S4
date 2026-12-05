@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     S4_ENG_SPEC_TQ_DURING: 65515
   response: 7E905622110FFEB
+- expected_values:
+    S4_ENG_SPEC_TQ_DURING: 65521
+  response: 7E905622110FFF1

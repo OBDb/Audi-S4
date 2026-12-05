@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     S4_IAT_BEFORE_THROTTLE: -39.75
   response: 7E8056215C10B7D
+- expected_values:
+    S4_IAT_BEFORE_THROTTLE: -39.75
+  response: 7E8056215C10B7F

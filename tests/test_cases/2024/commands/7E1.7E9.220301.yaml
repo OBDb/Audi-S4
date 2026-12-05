@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     S4_CTRL_MODULE_T: 37
   response: 7E9046203014D
+- expected_values:
+    S4_CTRL_MODULE_T: 39
+  response: 7E9046203014F

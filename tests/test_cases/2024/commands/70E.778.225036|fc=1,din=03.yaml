@@ -25,3 +25,8 @@ test_cases:
   response: |-
     778100C625036007000
     778217901E2022F00AA
+- expected_values:
+    S4_HUMIDITY_SENS_REL: 56.925
+  response: |-
+    778100C625036007200
+    778217301E4023700AA

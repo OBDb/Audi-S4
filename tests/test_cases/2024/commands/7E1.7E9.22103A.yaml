@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     S4_TIME_AFTERRUN: 0
   response: 7E90562103A0000
+- expected_values:
+    S4_TIME_AFTERRUN: 36
+  response: 7E90562103A0024

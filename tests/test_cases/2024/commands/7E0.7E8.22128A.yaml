@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     S4_FUEL_T: 66
   response: 7E80462128A98
+- expected_values:
+    S4_FUEL_T: 69.75
+  response: 7E80462128A9D

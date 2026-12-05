@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     S4_COOLANT_T_MODELED_VALUE: 69.2
   response: 7E8056213A00D5F
+- expected_values:
+    S4_COOLANT_T_MODELED_VALUE: 70
+  response: 7E8056213A00D67

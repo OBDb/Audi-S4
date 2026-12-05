@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     S4_AAT_V1: 50.48
   response: 7E8056214F80B14
+- expected_values:
+    S4_AAT_V1: 51.38
+  response: 7E8056214F80B19

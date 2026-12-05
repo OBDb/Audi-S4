@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     S4_ECT_ENG_OUTLET_CALC: 21.5
   response: 7E8056210640B82
+- expected_values:
+    S4_ECT_ENG_OUTLET_CALC: 24.6
+  response: 7E8056210640BA1

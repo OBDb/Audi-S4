@@ -4,6 +4,9 @@ test_cases:
     S4_PQ35_ACCEL_PED_1: -12.4
   response: 7E805621221FFC2
 - expected_values:
+    S4_PQ35_ACCEL_PED_1: -7
+  response: 7E805621221FFDD
+- expected_values:
     S4_PQ35_ACCEL_PED_1: -5.4
   response: 7E805621221FFE5
 - expected_values:

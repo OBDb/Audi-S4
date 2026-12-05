@@ -1,5 +1,8 @@
 command_id: 7E0.7E8.22174A
 test_cases:
 - expected_values:
+    S4_EXH_CAM_ADPT_BIAS: 0.85695
+  response: 7E80562174A0027
+- expected_values:
     S4_EXH_CAM_ADPT_BIAS: 0.92287
   response: 7E80562174A002A

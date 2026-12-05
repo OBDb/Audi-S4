@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     S4_BAT_SOC: 52
   response: 77A04622A0C34
+- expected_values:
+    S4_BAT_SOC: 53
+  response: 77A04622A0C35

@@ -4,5 +4,8 @@ test_cases:
     S4_TQ_LOSS_ADPT_GEAR: -2.4
   response: 7E805621224FFE8
 - expected_values:
+    S4_TQ_LOSS_ADPT_GEAR: -2.3
+  response: 7E805621224FFE9
+- expected_values:
     S4_TQ_LOSS_ADPT_GEAR: -2.1
   response: 7E805621224FFEB

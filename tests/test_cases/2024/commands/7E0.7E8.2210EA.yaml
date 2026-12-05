@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     S4_OPEN_CAM_SHFT_ANG: 1
   response: 7E8056210EA000A
+- expected_values:
+    S4_OPEN_CAM_SHFT_ANG: -69.8
+  response: 7E8056210EAFD46

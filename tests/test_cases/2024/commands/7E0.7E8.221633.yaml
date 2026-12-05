@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     S4_LONGITUDINAL_ACCEL: -0.154
   response: 7E805621633FF66
+- expected_values:
+    S4_LONGITUDINAL_ACCEL: -0.152
+  response: 7E805621633FF68

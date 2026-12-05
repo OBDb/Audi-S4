@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     S4_A_C_REFRIGERANT_PRES: 0
   response: '7E8056210170000'
+- expected_values:
+    S4_A_C_REFRIGERANT_PRES: 51000
+  response: 7E805621017639C

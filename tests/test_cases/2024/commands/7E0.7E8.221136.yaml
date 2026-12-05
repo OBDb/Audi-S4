@@ -1,6 +1,9 @@
 command_id: 7E0.7E8.221136
 test_cases:
 - expected_values:
+    S4_HEIGHT_CORR: 1.0061
+  response: '7E8056211364064'
+- expected_values:
     S4_HEIGHT_CORR: 1.00622
   response: '7E8056211364066'
 - expected_values:

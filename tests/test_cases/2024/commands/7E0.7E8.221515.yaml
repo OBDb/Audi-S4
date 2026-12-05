@@ -1,6 +1,9 @@
 command_id: 7E0.7E8.221515
 test_cases:
 - expected_values:
+    S4_CAT_T_CALC: 175
+  response: 7E8046215152D
+- expected_values:
     S4_CAT_T_CALC: 180
   response: 7E8046215152E
 - expected_values:

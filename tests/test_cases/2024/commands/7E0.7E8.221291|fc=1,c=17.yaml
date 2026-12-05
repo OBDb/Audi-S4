@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     S4_COOLANT_T_AT_ENGINE_START: 69.2
   response: 7E8056212910D5F
+- expected_values:
+    S4_COOLANT_T_AT_ENGINE_START: 76.8
+  response: 7E8056212910DAB

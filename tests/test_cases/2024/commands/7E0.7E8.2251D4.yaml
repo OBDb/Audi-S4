@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     S4_CYL_BLOCK_T_SENS: 69.7
   response: 7E8056251D40D64
+- expected_values:
+    S4_CYL_BLOCK_T_SENS: 78.3
+  response: 7E8056251D40DBA

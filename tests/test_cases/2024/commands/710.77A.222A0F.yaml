@@ -4,5 +4,8 @@ test_cases:
     S4_USE_BAT_CHG: 15
   response: 77A04622A0F0F
 - expected_values:
+    S4_USE_BAT_CHG: 18
+  response: 77A04622A0F12
+- expected_values:
     S4_USE_BAT_CHG: 20
   response: 77A04622A0F14

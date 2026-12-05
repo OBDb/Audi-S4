@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     S4_ANALYSIS_CLU_1_MAX_T: -4865
   response: 7E905621064FFEC
+- expected_values:
+    S4_ANALYSIS_CLU_1_MAX_T: -3329
+  response: 7E905621064FFF2
