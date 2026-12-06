@@ -1,6 +1,9 @@
 command_id: 7E0.7E8.221509
 test_cases:
 - expected_values:
+    S4_AMBIENT_AIR_P: 1017.198
+  response: 7E80562150965E2
+- expected_values:
     S4_AMBIENT_AIR_P: 1017.588
   response: 7E80562150965EC
 - expected_values:

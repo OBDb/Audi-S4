@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     S4_A_C_COMPRESSOR_TORQUE: 0
   response: 7E80562101A0000
+- expected_values:
+    S4_A_C_COMPRESSOR_TORQUE: 25
+  response: 7E80562101A00FA

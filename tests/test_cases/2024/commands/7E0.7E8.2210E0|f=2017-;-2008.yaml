@@ -3,3 +3,15 @@ test_cases:
 - expected_values:
     S4_ODO: 30250
   response: 7E8076210E00000762A
+- expected_values:
+    S4_ODO: 30251
+  response: 7E8076210E00000762B
+- expected_values:
+    S4_ODO: 30296
+  response: 7E8076210E000007658
+- expected_values:
+    S4_ODO: 30297
+  response: 7E8076210E000007659
+- expected_values:
+    S4_ODO: 30298
+  response: 7E8076210E00000765A

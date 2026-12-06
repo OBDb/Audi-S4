@@ -4,6 +4,9 @@ test_cases:
     S4_GEN_CURRENT: 9
   response: 77A05622A1C0000
 - expected_values:
+    S4_GEN_CURRENT: 65.2
+  response: 77A05622A1C0232
+- expected_values:
     S4_GEN_CURRENT: 72.3
   response: 77A05622A1C0279
 - expected_values:

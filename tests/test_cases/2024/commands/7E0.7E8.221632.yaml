@@ -1,6 +1,9 @@
 command_id: 7E0.7E8.221632
 test_cases:
 - expected_values:
+    S4_EOT_MEAS: 42.8
+  response: 7E8056216320C57
+- expected_values:
     S4_EOT_MEAS: 68
   response: 7E8056216320D53
 - expected_values:
