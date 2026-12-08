@@ -4,5 +4,5 @@ test_cases:
     S4_ODO: 30250
   response: 7E8076210E00000762A
 - expected_values:
-    S4_ODO: 30342
-  response: 7E8076210E000007686
+    S4_ODO: 30358
+  response: 7E8076210E000007696

@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     S4_WARM_UPS: 198
   response: 7E80462F430C6
+- expected_values:
+    S4_WARM_UPS: 201
+  response: 7E80462F430C9

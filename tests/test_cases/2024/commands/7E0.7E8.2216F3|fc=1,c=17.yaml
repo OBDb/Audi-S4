@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     S4_CRANKSHAFT_VSS: 0
   response: 7E8056216F30000
+- expected_values:
+    S4_CRANKSHAFT_VSS: 565.5
+  response: 7E8056216F3046B
