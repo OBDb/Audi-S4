@@ -4,5 +4,5 @@ test_cases:
     S4_BATTERY_V: 11520
   response: 7E80562105A0240
 - expected_values:
-    S4_BATTERY_V: 14860
-  response: 7E80562105A02E7
+    S4_BATTERY_V: 15100
+  response: 7E80562105A02F3

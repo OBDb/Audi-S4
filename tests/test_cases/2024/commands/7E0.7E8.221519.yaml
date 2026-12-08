@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     S4_FUEL_CONS_ACT_DRIVE: 0
   response: '7E8056215190000'
+- expected_values:
+    S4_FUEL_CONS_ACT_DRIVE: 0.09
+  response: '7E8056215190009'

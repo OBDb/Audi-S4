@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     S4_CLR_DIST: 7977
   response: 7E80562F4311F29
+- expected_values:
+    S4_CLR_DIST: 8083
+  response: 7E80562F4311F93

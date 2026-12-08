@@ -7,6 +7,9 @@ test_cases:
     S4_BAT_V_2A07: 12.083
   response: 77A05622A071F93
 - expected_values:
+    S4_BAT_V_2A07: 14.756
+  response: 77A05622A072A04
+- expected_values:
     S4_BAT_V_2A07: 14.813
   response: 77A05622A072A3D
 - expected_values:

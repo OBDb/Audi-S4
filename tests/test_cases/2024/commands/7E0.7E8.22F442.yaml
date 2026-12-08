@@ -10,5 +10,8 @@ test_cases:
     S4_VPWR: 11.9
   response: 7E80562F4422E7C
 - expected_values:
+    S4_VPWR: 14.58
+  response: 7E80562F44238F4
+- expected_values:
     S4_VPWR: 14.74
   response: 7E80562F4423994
