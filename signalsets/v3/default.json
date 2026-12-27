@@ -1430,7 +1430,7 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "11CD"}, "freq": 1, "dbgfilter": { "to": 2019, "years": [2021, 2022, 2023], "from": 2025 },
   "signals": [
-    {"id": "S4_TCO_1_SYS", "path": "Engine", "fmt": { "len": 16, "max": 255.99609375, "div": 256, "unit": "celsius" }, "name": "TCO_1_SYS"}
+    {"id": "S4_TCO_1_SYS", "path": "Engine", "fmt": { "len": 16, "max": 255.996, "div": 256, "unit": "celsius" }, "name": "TCO_1_SYS"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "11CE"}, "freq": 1, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
